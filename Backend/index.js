@@ -29,4 +29,4 @@ app.use('/api/users', userRouter);
     } catch (error) {
         console.log("Error: ", error);
     }
-})();
+})(); // called immediately to connect to the database and start the server

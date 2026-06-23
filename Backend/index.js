@@ -5,6 +5,7 @@ dotenv.config();
 const connectDb = require("./src/utils/db");
 const cors = require('cors');
 
+
 const app = express();
 app.use(cookieParser());
 app.use(cors({
@@ -18,7 +19,7 @@ const PORT = process.env.PORT || 3007;
 app.use(express.json());
 
 const userRouter = require('./src/routes.js/userRouter.js');
-app.use('/api/users', userRouter);
+app.use('/api/users', userRouter); 
 
 (async () => {
     try {
